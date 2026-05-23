@@ -1,0 +1,16 @@
+{
+  "name": "review-planet",
+  "version": "1.0.0",
+  "description": "本地 Markdown 笔记复习星球网页应用",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "review",
+    "markdown",
+    "canvas",
+    "notes"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>复习星球</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <canvas id="space" aria-label="复习星球宇宙"></canvas>
+
+    <header class="topbar">
+      <div class="identity">
+        <div class="mark" aria-hidden="true"></div>
+        <div>
+          <h1 id="viewTitle">复习星球</h1>
+          <p id="folderStatus">正在读取 notes 文件夹</p>
+        </div>
+      </div>
+      <nav class="actions" aria-label="宇宙操作">
+        <button id="backButton" type="button" class="ghost hidden" title="返回上一级空间">返回</button>
+        <button id="overviewButton" type="button" title="缩小当前空间并查看所有星系">总览</button>
+        <button id="newGalaxyButton" type="button" title="创建一个没有笔记的空白星系">新建星系</button>
+        <button id="testDueButton" type="button" title="把当前空间的星球设置为需要复习状态">一键需复习</button>
+        <button id="mergeButton" type="button" title="把当前空间中的星球归档为星系">合并星系</button>
+      </nav>
+    </header>
+
+    <aside id="planetPanel" class="planet-panel hidden" aria-live="polite"></aside>
+
+    <section id="emptyState" class="empty-state hidden">
+      <h2>等待第一颗知识星球</h2>
+      <p>notes 文件夹暂无 Markdown 笔记。</p>
+    </section>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>

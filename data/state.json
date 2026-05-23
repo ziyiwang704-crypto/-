@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "createdAt": "2026-05-23T08:51:26.176Z",
+  "notes": {
+    "319259be-d3ef-4264-ab6e-d0bc4aecfc4f": {
+      "id": "319259be-d3ef-4264-ab6e-d0bc4aecfc4f",
+      "relPath": "计算机/哈希表示例.md",
+      "addedAt": "2026-05-23T08:51:44.416Z",
+      "firstSeenAt": "2026-05-23T08:51:44.416Z",
+      "fileCreatedAt": "2026-05-23T08:46:43.304Z",
+      "reviewCount": 4,
+      "reviewHistory": [
+        {
+          "reviewedAt": "2026-05-23T08:52:55.243Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:00:05.177Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:15:02.641Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:18:39.794Z"
+        }
+      ],
+      "title": "哈希表",
+      "fileName": "哈希表示例.md",
+      "size": 395,
+      "modifiedAt": "2026-05-23T08:46:43.304Z",
+      "topic": "哈希表",
+      "seed": 0.11699832023982851,
+      "lastReviewedAt": "2026-04-18T00:13:30.240Z",
+      "galaxyId": "75bba127-fdf2-4e48-954b-5521b38a0ad5",
+      "testForcedDueAt": "2026-05-23T09:49:30.240Z"
+    },
+    "1a9d6806-7338-4925-b072-091156b3a21c": {
+      "id": "1a9d6806-7338-4925-b072-091156b3a21c",
+      "relPath": "数据结构/链表示例.md",
+      "addedAt": "2026-05-23T08:53:17.911Z",
+      "firstSeenAt": "2026-05-23T08:53:17.911Z",
+      "fileCreatedAt": "2026-05-23T08:53:12.243Z",
+      "reviewCount": 8,
+      "reviewHistory": [
+        {
+          "reviewedAt": "2026-05-23T09:00:29.649Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:00:34.178Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:00:37.579Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:15:18.271Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:32:45.966Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:32:49.735Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:32:52.408Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:47:29.006Z"
+        }
+      ],
+      "title": "链表",
+      "fileName": "链表示例.md",
+      "size": 317,
+      "modifiedAt": "2026-05-23T08:53:12.243Z",
+      "topic": "链表",
+      "seed": 0.45501318584545825,
+      "galaxyId": "186122b9-0978-4fa5-8836-4233b11d8f95",
+      "lastReviewedAt": "2026-05-23T09:47:29.006Z"
+    },
+    "26878637-987f-42ba-aa15-3bc9477bf718": {
+      "id": "26878637-987f-42ba-aa15-3bc9477bf718",
+      "relPath": "计算机/操作系统-进程调度.md",
+      "addedAt": "2026-05-23T09:24:04.110Z",
+      "firstSeenAt": "2026-05-23T09:24:04.110Z",
+      "fileCreatedAt": "2026-05-23T09:20:50.415Z",
+      "reviewCount": 0,
+      "reviewHistory": [],
+      "title": "进程调度",
+      "fileName": "操作系统-进程调度.md",
+      "size": 493,
+      "modifiedAt": "2026-05-23T09:20:50.415Z",
+      "topic": "进程调度",
+      "seed": 0.9260027550454258,
+      "galaxyId": "75bba127-fdf2-4e48-954b-5521b38a0ad5",
+      "lastReviewedAt": "2026-05-22T05:30:18.240Z",
+      "testForcedDueAt": "2026-05-23T09:49:30.240Z"
+    },
+    "ce26024d-6915-4948-b998-a405be4877c2": {
+      "id": "ce26024d-6915-4948-b998-a405be4877c2",
+      "relPath": "计算机/数组与双指针.md",
+      "addedAt": "2026-05-23T09:24:04.110Z",
+      "firstSeenAt": "2026-05-23T09:24:04.110Z",
+      "fileCreatedAt": "2026-05-23T09:20:50.414Z",
+      "reviewCount": 1,
+      "reviewHistory": [
+        {
+          "reviewedAt": "2026-05-23T09:47:37.888Z"
+        }
+      ],
+      "title": "数组与双指针",
+      "fileName": "数组与双指针.md",
+      "size": 501,
+      "modifiedAt": "2026-05-23T09:20:50.415Z",
+      "topic": "数组与双指针",
+      "seed": 0.19289025622254477,
+      "lastReviewedAt": "2026-05-19T20:51:54.240Z",
+      "galaxyId": "75bba127-fdf2-4e48-954b-5521b38a0ad5",
+      "testForcedDueAt": "2026-05-23T09:49:30.240Z"
+    },
+    "8be2921f-40b9-4913-976a-034582cd8c95": {
+      "id": "8be2921f-40b9-4913-976a-034582cd8c95",
+      "relPath": "计算机/离散数学-图论基础.md",
+      "addedAt": "2026-05-23T09:24:04.110Z",
+      "firstSeenAt": "2026-05-23T09:24:04.110Z",
+      "fileCreatedAt": "2026-05-23T09:20:50.416Z",
+      "reviewCount": 2,
+      "reviewHistory": [
+        {
+          "reviewedAt": "2026-05-23T09:47:35.096Z"
+        },
+        {
+          "reviewedAt": "2026-05-23T09:50:09.746Z"
+        }
+      ],
+      "title": "图论基础",
+      "fileName": "离散数学-图论基础.md",
+      "size": 450,
+      "modifiedAt": "2026-05-23T09:20:50.416Z",
+      "topic": "图论基础",
+      "seed": 0.3410910191808573,
+      "lastReviewedAt": "2026-05-23T09:50:09.746Z",
+      "galaxyId": "75bba127-fdf2-4e48-954b-5521b38a0ad5",
+      "testForcedDueAt": "2026-05-23T09:49:30.240Z"
+    },
+    "b939cc3c-fbea-4489-b8fd-2a43edd20b4a": {
+      "id": "b939cc3c-fbea-4489-b8fd-2a43edd20b4a",
+      "relPath": "计算机/算法题-最长上升子序列.md",
+      "addedAt": "2026-05-23T09:24:04.110Z",
+      "firstSeenAt": "2026-05-23T09:24:04.110Z",
+      "fileCreatedAt": "2026-05-23T09:20:50.416Z",
+      "reviewCount": 0,
+      "reviewHistory": [],
+      "title": "最长上升子序列",
+      "fileName": "算法题-最长上升子序列.md",
+      "size": 486,
+      "modifiedAt": "2026-05-23T09:20:50.416Z",
+      "topic": "最长上升子序列",
+      "seed": 0.09193393008129995,
+      "galaxyId": "75bba127-fdf2-4e48-954b-5521b38a0ad5",
+      "lastReviewedAt": "2026-05-22T05:30:18.240Z",
+      "testForcedDueAt": "2026-05-23T09:49:30.240Z"
+    },
+    "d4b56858-0ab4-4d8b-a2ee-13c23a78cdc8": {
+      "id": "d4b56858-0ab4-4d8b-a2ee-13c23a78cdc8",
+      "relPath": "计算机/英语-学术写作连接词.md",
+      "addedAt": "2026-05-23T09:24:04.110Z",
+      "firstSeenAt": "2026-05-23T09:24:04.110Z",
+      "fileCreatedAt": "2026-05-23T09:20:50.416Z",
+      "reviewCount": 0,
+      "reviewHistory": [],
+      "title": "学术写作连接词",
+      "fileName": "英语-学术写作连接词.md",
+      "size": 277,
+      "modifiedAt": "2026-05-23T09:20:50.417Z",
+      "topic": "学术写作连接词",
+      "seed": 0.6403343110904876,
+      "galaxyId": "75bba127-fdf2-4e48-954b-5521b38a0ad5",
+      "lastReviewedAt": "2026-05-22T05:30:18.240Z",
+      "testForcedDueAt": "2026-05-23T09:49:30.240Z"
+    }
+  },
+  "galaxies": {
+    "186122b9-0978-4fa5-8836-4233b11d8f95": {
+      "id": "186122b9-0978-4fa5-8836-4233b11d8f95",
+      "name": "数据结构",
+      "folder": "数据结构",
+      "createdAt": "2026-05-23T08:53:17.984Z",
+      "noteIds": [
+        "1a9d6806-7338-4925-b072-091156b3a21c"
+      ],
+      "seed": 0.6953184403701029
+    },
+    "6ae7dd6b-27a9-4103-81fb-ca99ed579d58": {
+      "id": "6ae7dd6b-27a9-4103-81fb-ca99ed579d58",
+      "name": "空白测试",
+      "folder": "空白测试",
+      "createdAt": "2026-05-23T09:24:38.819Z",
+      "noteIds": [],
+      "seed": 0.9751974539773532
+    },
+    "75bba127-fdf2-4e48-954b-5521b38a0ad5": {
+      "id": "75bba127-fdf2-4e48-954b-5521b38a0ad5",
+      "name": "计算机",
+      "folder": "计算机",
+      "createdAt": "2026-05-23T09:46:50.803Z",
+      "noteIds": [
+        "319259be-d3ef-4264-ab6e-d0bc4aecfc4f",
+        "26878637-987f-42ba-aa15-3bc9477bf718",
+        "ce26024d-6915-4948-b998-a405be4877c2",
+        "8be2921f-40b9-4913-976a-034582cd8c95",
+        "b939cc3c-fbea-4489-b8fd-2a43edd20b4a",
+        "d4b56858-0ab4-4d8b-a2ee-13c23a78cdc8"
+      ],
+      "seed": 0.6413373902070656
+    }
+  }
+}
